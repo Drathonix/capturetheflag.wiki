@@ -32,3 +32,9 @@ Teams rebuild defenses and have one opportunity to switch their classes should i
 
 ### Final Combat Stage:
 Lasts 30 minutes, players must capture the flags to win. If the win condition is not met the team with the most flags will win (unless tie)
+
+# Disabled Recipes and Features
+* Cannot sleep
+* Always Daytime
+* No weather
+* Anvils, Grindstones, and enchanting tables cannot be crafted. Enchanting tables are replaced by the holy enchanter structure.
