@@ -2,6 +2,7 @@
 The Holy Enchanter is a better version of Minecraft's enchanting table with the ability to enchant items multiple times.
 
 Enchantment cost is not the same as vanilla though.
+
 ![image](https://github.com/user-attachments/assets/bfc7fa3f-3b45-4054-b7f7-85ac5f875964)
 
 ### Levels
