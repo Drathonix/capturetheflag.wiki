@@ -1,0 +1,28 @@
+### Description
+"Master of the Deep, an essential support class towards resource collection. Has a significant advantage in the underground."
+
+### Unique Enchantments
+* Fortune II-III 
+* Efficiency III-V
+* Depth Strider II-III
+* Knockback I-II
+* Punch I
+### Respawn Tools
+* 8x Steak
+* Iron Pickaxe (vanishing), 
+* Stone Axe (vanishing), 
+* Stone Sword (vanishing)
+### Buffs
+Permanent Haste I, boosted to Haste II in team territory.
+
+### Special Abilities
+Smelter: 3x furnace speed.
+
+### Stats
+* 20% less damage from mobs
+* 20% less likely to be detected
+* 5% less damage from players
+
+## Special Items and Recipes
+### Blast Pickaxe
+Mines a 3x3 area while using the same durability. Has reduced enchantability.
