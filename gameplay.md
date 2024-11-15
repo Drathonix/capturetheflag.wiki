@@ -8,6 +8,8 @@ It looks like this:
 
 ![map](https://github.com/user-attachments/assets/365b38b0-1df0-4e61-91bd-1166ab1f338f)
 
+### [Holy Enchanter](https://github.com/Drathonix/capturetheflag/wiki/holy_enchanter)
+Each quadrant generates 2 holy enchanters on the world surface.
 
 ### Flags
 Flags are represented by wool are generated exactly opposite of each other. For a flag to be captured, a player must enter the glowstone zone surrounding the floating wool object and then return the stolen flag to their own. Players will glow when they are holding a flag. If the player dies the flag will be returned to its zone instantly.
