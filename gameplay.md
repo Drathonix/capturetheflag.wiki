@@ -31,4 +31,4 @@ Lasts 15 minutes, Players can now capture flags. If a flag is captured the remai
 Teams rebuild defenses and have one opportunity to switch their classes should it be necessary. Players cannot enter enemy territory.
 
 ### Final Combat Stage:
-Lasts 30 minutes, players must cvapture the flags to win. If the win condition is not met the team with the most flags will win (unless tie)
+Lasts 30 minutes, players must capture the flags to win. If the win condition is not met the team with the most flags will win (unless tie)
