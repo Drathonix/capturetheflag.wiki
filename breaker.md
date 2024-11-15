@@ -26,3 +26,5 @@ Smelter: 3x furnace speed.
 ## Special Items and Recipes
 ### Blast Pickaxe
 Mines a 3x3 area while using the same durability. Has reduced enchantability.
+![image](https://github.com/user-attachments/assets/4fcd8927-1c6c-4568-9333-4e3d10446344)
+
