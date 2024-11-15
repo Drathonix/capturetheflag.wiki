@@ -10,10 +10,23 @@ It looks like this:
 
 
 ### Flags
-Flags are generated exactly opposite of each other
+Flags are represented by wool are generated exactly opposite of each other. For a flag to be captured, a player must enter the glowstone zone surrounding the floating wool object and then return the stolen flag to their own. Players will glow when they are holding a flag. If the player dies the flag will be returned to its zone instantly.
+
+A 30 second re-steal cooldown is applied any time the flag is returned either from death or capture.
+
+By default teams have to capture 3 flags to win.
 
 # Stages
 The game is split into 4 stages:
 
 ### Preparation Stage:
-During this
+Lasts 30 minutes, During this stage players must focus on resource gathering and defense construction. Players can enter the neutral territories and fight each other. Players cannot enter the enemy territory during this time (edges indicated by particles)
+
+### Combat Stage:
+Lasts 15 minutes, Players can now capture flags. If a flag is captured the remaining stage time will be reduced by 5 minutes.
+
+### Recovery Stage:
+Teams rebuild defenses and have one opportunity to switch their classes should it be necessary. Players cannot enter enemy territory.
+
+### Final Combat Stage:
+Lasts 30 minutes, players must cvapture the flags to win. If the win condition is not met the team with the most flags will win (unless tie)
