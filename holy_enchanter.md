@@ -2,6 +2,7 @@
 The Holy Enchanter is a better version of Minecraft's enchanting table with the ability to enchant items multiple times.
 
 Enchantment cost is not the same as vanilla though.
+![image](https://github.com/user-attachments/assets/bfc7fa3f-3b45-4054-b7f7-85ac5f875964)
 
 ### Levels
 Level costs differ per enchantment, with the cost to enchant increasing based on the level of each enchantment. Level costs are additive. As an example efficiency costs 4 levels per power, this means Efficiency V costs 20 levels in total.
