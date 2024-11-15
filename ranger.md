@@ -18,7 +18,7 @@
 Speed I in team territory.
 
 ### Special Abilities
-Scrounging: Receives 1 arrow per second, up to 64, Can reduce generation rate and arrow cap in exchange for potion arrows. Only rangers can use these arrows.
+Scrounging: Receives 1 arrow per second, up to 64.
 
 ### Stats
 * 20% increase ranged weapon damage.
