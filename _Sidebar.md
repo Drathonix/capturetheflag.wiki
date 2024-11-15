@@ -4,4 +4,4 @@
 * [Slayer](https://github.com/Drathonix/capturetheflag/wiki/slayer)
 * [Ranger](https://github.com/Drathonix/capturetheflag/wiki/ranger)
 # [Gameplay](https://github.com/Drathonix/capturetheflag/wiki/gameplay)
-# [Holy Enchanter](https://github.com/Drathonix/capturetheflag/wiki/holy_enchanter)
+* [Holy Enchanter](https://github.com/Drathonix/capturetheflag/wiki/holy_enchanter)
