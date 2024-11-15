@@ -1,3 +1,33 @@
-![image](https://github.com/user-attachments/assets/7efdca50-6460-48a2-b0a8-313a6baedfb8)
-![image](https://github.com/user-attachments/assets/0467e7a2-4e0e-4258-9edc-c03c84d0744c)
+### Description
+"The destroyer of civilizations, this offensive class specializes in defeating the enemy with sheer force of might. Has a significant advantage in hand-to-hand combat, but is vulnerable to mobs."
+
+### Unique Enchantments
+* Thorns I
+* Fire Aspect I-II
+* Sweeping Edge I-III
+* Sharpness III
+* Wind Burst I
+* Density II
+* Breach I
+### Respawn Tools
+* 8x Steak
+* Stone Pickaxe (vanishing), 
+* Stone Axe (vanishing), 
+* Iron Sword (vanishing)
+### Buffs
+Health Boost I in team territory.
+
+### Special Abilities
+Bloodlust: Gain 5 seconds of speed I and 4 seconds of Strength I after killing a living being.
+
+### Stats
+* 10% more damage from mobs
+
+## Special Items and Recipes
+### Heavy Mace
+* A vanilla mace.
+* ![image](https://github.com/user-attachments/assets/7efdca50-6460-48a2-b0a8-313a6baedfb8)
+### Reflector Shield (Black Shield)
+* Reflects 7% of damage on successful blocks.
+* ![image](https://github.com/user-attachments/assets/0467e7a2-4e0e-4258-9edc-c03c84d0744c)
 
