@@ -30,5 +30,6 @@ Bloodlust: Gain 5 seconds of speed I and 4 seconds of Strength I after killing a
 
 ### Reflector Shield (Black Shield)
 * Reflects 7% of damage on successful blocks.
-* ![image](https://github.com/user-attachments/assets/0467e7a2-4e0e-4258-9edc-c03c84d0744c)
+* ![image](https://github.com/user-attachments/assets/e3363e44-8c32-48bf-aea0-f4e4f59f6c15)
+
 
