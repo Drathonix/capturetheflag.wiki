@@ -33,6 +33,7 @@ Cobbler: Passively generates 1 cobblestone per second. Can be stored in chests f
 * ![image](https://github.com/user-attachments/assets/85fae58c-0ded-4d85-8e32-3dcbfe2156b3)
 ### Bricklayer
 * Places multiple blocks at once towards the player. Must be held in the offhand.
-* ![image](https://github.com/user-attachments/assets/4949494e-9474-424d-ba8b-86213e233228)
+* ![image](https://github.com/user-attachments/assets/640ba6bc-d047-473c-a4ee-b44e2ca6b48b)
+
 
 
