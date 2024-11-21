@@ -26,7 +26,8 @@ Bloodlust: Gain 5 seconds of speed I and 4 seconds of Strength I after killing a
 ## Special Items and Recipes
 ### Heavy Mace
 * A vanilla mace.
-* ![image](https://github.com/user-attachments/assets/7efdca50-6460-48a2-b0a8-313a6baedfb8)
+* ![image](https://github.com/user-attachments/assets/c8c3e196-ffb5-4ed1-b0f3-0e6a7288a717)
+
 ### Reflector Shield (Black Shield)
 * Reflects 7% of damage on successful blocks.
 * ![image](https://github.com/user-attachments/assets/0467e7a2-4e0e-4258-9edc-c03c84d0744c)
