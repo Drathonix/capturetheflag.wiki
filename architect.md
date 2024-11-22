@@ -1,5 +1,5 @@
 ### Description
-"The creator of cities, this defensive class specializes in building defences quickly. Has a significant advantage above ground."
+"The creator of cities, this defensive class specializes in building defenses quickly. Has a significant advantage above ground."
 
 ### Unique Enchantments
 * Swiftsneak II-III
@@ -7,8 +7,8 @@
 * Punch I
 * Infinity
 ### Respawn Tools
-* 8x Steak
-* Stone Pickaxe (vanishing), 
+* 12x Steak
+* Iron Pickaxe (vanishing), 
 * Stone Axe (vanishing), 
 * Stone Sword (vanishing)
 * Iron Shovel (vanishing)
