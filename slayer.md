@@ -10,15 +10,15 @@
 * Density II
 * Breach I
 ### Respawn Tools
-* 8x Steak
-* Stone Pickaxe (vanishing), 
+* 12x Steak
+* Iron Pickaxe (vanishing), 
 * Stone Axe (vanishing), 
 * Iron Sword (vanishing)
 ### Buffs
 Health Boost I in team territory.
 
 ### Special Abilities
-Bloodlust: Gain 5 seconds of speed I and 4 seconds of Strength I after killing a living being.
+Bloodlust: Gain 10 seconds of speed I and 10 seconds of Strength I after killing a living being.
 
 ### Stats
 * 10% more damage from mobs
