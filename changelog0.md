@@ -1,10 +1,8 @@
-CTW Changelog:
-1. Ranger nerfs:
-
-a. Nerfed the longbow velocity, it has been cut in half.
-b. Removed the territorial speed buff. This class now has no perma potion effects.
-c. Reduced arrow damage multiplier from 1.2 to 1.10.
-d. Maximum power enchant reduced from 4 to 3.
+### Ranger nerfs:
+1. Nerfed the longbow velocity, it has been cut in half.
+2. Removed the territorial speed buff. This class now has no perma potion effects.
+3. Reduced arrow damage multiplier from 1.2 to 1.10.
+4. Maximum power enchant reduced from 4 to 3.
 
 2. Warrior Buffs:
 
