@@ -3,34 +3,34 @@
 
 ### Unique Enchantments
 * Punch II
-* Power III-IV
+* Power III
 * Quickdraw II
 * Multishot I
 * Loyalty III
 * Flame I
 ### Respawn Tools
-* 8x Steak
-* Stone Pickaxe (vanishing), 
+* 12x Steak
+* Iron Pickaxe (vanishing), 
 * Stone Axe (vanishing), 
 * Bow (vanishing)
-* 16 Arrows
+* 8 Arrows
 ### Buffs
-Speed I in team territory.
+None
 
 ### Special Abilities
 Scrounging: Receives 1 arrow per second, up to 64.
 
 ### Stats
-* 20% increase ranged weapon damage.
+* 10% increase ranged weapon damage.
 
 ## Special Items and Recipes
 ### Trident
 * Has 15% armor piercing capability
 *![image](https://github.com/user-attachments/assets/684d5260-160d-4a56-a116-b55785f4b88c)
 ### Longbow
-* Has 2x arrow velocity but around the same amount of damage. 2x velocity = 2x range. Snipe your enemies.
+* Has 1.5x arrow velocity but around the same amount of damage. Snipe your enemies.
 * ![image](https://github.com/user-attachments/assets/6fef73fe-5eaf-4743-90d7-adab99c489ee)
 ### Crossbow
-* A normal crossbow
+* No.
 * ![image](https://github.com/user-attachments/assets/5e5d2674-9666-48a8-b21a-489a667b6d16)
 
