@@ -22,7 +22,7 @@ By default teams have to capture 3 flags to win.
 The game is split into 4 stages:
 
 ### Preparation Stage:
-Lasts 30 minutes, During this stage players must focus on resource gathering and defense construction. Players can enter the neutral territories and fight each other. Players cannot enter the enemy territory during this time (edges indicated by particles)
+Lasts 25 minutes, During this stage players must focus on resource gathering and defense construction. Players can enter the neutral territories and fight each other. Players cannot enter the enemy territory during this time (edges indicated by particles)
 
 ### Combat Stage:
 Lasts 15 minutes, Players can now capture flags. If a flag is captured the remaining stage time will be reduced by 5 minutes.
