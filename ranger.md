@@ -30,7 +30,4 @@ Scrounging: Receives 1 arrow per second, up to 64.
 ### Longbow
 * Has 1.5x arrow velocity but around the same amount of damage. Snipe your enemies.
 * ![image](https://github.com/user-attachments/assets/6fef73fe-5eaf-4743-90d7-adab99c489ee)
-### Crossbow
-* No.
-* ![image](https://github.com/user-attachments/assets/5e5d2674-9666-48a8-b21a-489a667b6d16)
 
