@@ -8,8 +8,8 @@
 * Knockback I-II
 * Punch I
 ### Respawn Tools
-* 8x Steak
-* Iron Pickaxe (vanishing), 
+* 12x Steak
+* Iron Pickaxe (vanishing), Fortune I, 
 * Stone Axe (vanishing), 
 * Stone Sword (vanishing)
 ### Buffs
