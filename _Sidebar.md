@@ -8,3 +8,4 @@
 
 # Changelogs
 * [0](https://github.com/Drathonix/capturetheflag/wiki/changelog0)
+* [1](https://github.com/Drathonix/capturetheflag/wiki/changelog1)
