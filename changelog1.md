@@ -55,3 +55,5 @@ In an effort to grant the game more balance, I'm proposing adding the ability to
 ## Other Changes
 1. The "Smelter" passive ability granted to miners will become a permanent buff for all classes.
 2. The "Cobbler" passive ability will have its production increased from 1 to 2 for Architects.
+
+# Adding Other Ways to Get Gear
