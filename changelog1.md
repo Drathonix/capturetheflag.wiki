@@ -61,6 +61,11 @@ In an effort to grant the game more balance, I'm proposing adding the ability to
 # Adding Other Ways to Get Gear
 The second major change needs to be giving people new ways to get resources without needing to go mining.
 
-## Ore Structures
-### Iron Spires
-Large 
+## Ore Crystals
+Ore crystals are large structures that will spawn on the surface of the world. They can contain Iron, Copper, or Diamonds.
+### Iron Crystals
+Has tuff blocks at its top. Generates more iron ore at the top than the bottom.
+### Copper Crystals
+Has granite blocks at the top, more angular than iron. Generates more copper ore at the top than the bottom.
+### Diamond Crystals
+Much smaller than the other crystals. Made out of Deepslate, generates more at the top. Diamond crystals only spawn in neutral quadrants.
