@@ -34,7 +34,9 @@ In an effort to grant the game more balance, I'm proposing adding the ability to
 4. Ability has no effect in enemy territory.
 ### Fortunate
 1. Classification: Breaker
-2. Permanently grants Fortune I (*I/2) without requiring enchantment. Yes by I/2 I mean its 50% less likely to activate.
+2. Permanently grants chance to temporarily increase tool fortune level when breaking a block.
+3. Below y-20 the chance is 1 (*0.5).
+4. The chance diminishes above y-20, eventually reaching 0 at y64.
 ### Bullwark
 1. Classification: Slayer
 2. Upon blocking an attack with your shield gain 5 (*3) seconds of resistance I (20%) damage reduction.
@@ -57,3 +59,8 @@ In an effort to grant the game more balance, I'm proposing adding the ability to
 2. The "Cobbler" passive ability will have its production increased from 1 to 2 for Architects.
 
 # Adding Other Ways to Get Gear
+The second major change needs to be giving people new ways to get resources without needing to go mining.
+
+## Ore Structures
+### Iron Spires
+Large 
