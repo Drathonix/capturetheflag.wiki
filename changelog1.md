@@ -5,7 +5,7 @@ A new way of getting resources! A total of 36 Parkour Chambers will generate eac
 Each neutral quadrant receives 2 chambers of any difficulty on the surface. Team quadrants will receive 2 easy-medium chambers.
 Every quadrant also receives 3 medium-champion chambers from y48 to y0 and 4 hard-champion chambers between y-1 and y-48.
 
-Quadrants are weighted, meaning that some are more or less likely to spawn.
+Chambers are weighted, meaning that some are more or less likely to spawn.
 | Difficulty | Weight | Neutral Surface | Territory Surface | Underground | Deep Underground |
 |------------|--------|-----------------|-------------------|-------------|------------------|
 | Easy       | 20     | 20%             | 31.25%            | 0%          | 0%               |
