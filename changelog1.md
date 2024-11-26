@@ -21,7 +21,7 @@ Brutal: 4
 Champion: 1
 
 ### Rewards
-Rewards for beating a chamber scales with difficulty.
+Rewards for beating a chamber scales with difficulty. Decimal values indicate chance behavior.
 | Item                   | #Easy  | #Medium | #Hard  | #Brutal | #Champion |
 |------------------------|--------|---------|--------|---------|-----------|
 | Copper Ingot           | 8-32   | 0       | 0      | 0       | 0         |
