@@ -22,18 +22,18 @@ Champion: 1
 
 ### Rewards
 Rewards for beating a chamber scales with difficulty.
-| Name       | Unit Value | Is Dust | Ordinal | English Translation      |
-|------------|------------|---------|---------|--------------------------|
-| UNKNOWN    | 0          | No      | 0       | Misshapen _              |
-| NANO_DUST  | 1          | Yes     | 1       | Insignificant Speck of _ |
-| MINI_DUST  | 16         | Yes     | 2       | Miniscule Pile of _      |
-| Small_DUST | 36         | Yes     | 3       | Small _ Dust             |
-| DUST       | 144        | Yes     | 4       | _ Dust                   |
-| Nugget     | 16         | No      | 5       | _ Nugget                 |
-| Ingot      | 144        | No      | 6       | _ Ingot                  |
-| Plate      | 144        | No      | 7       | _ Plate                  |
-| Rod        | 72         | No      | 8       | _ Rod                    |
-| Gear       | 576        | No      | 9       | _ Plate                  |
+| Item                   | #Easy  | #Medium | #Hard  | #Brutal | #Champion |
+|------------------------|--------|---------|--------|---------|-----------|
+| Copper Ingot           | 8-32   | 0       | 0      | 0       | 0         |
+| Copper Block           | 0-3    | 1-4     | 0      | 0       | 0         |
+| Iron Ingot             | 2-16   | 4-24    | 8-36   | 16-48   | 32-64     |
+| Lapis                  | 1-8    | 2-20    | 6-28   | 20-40   | 32-64     |
+| Diamond                | 0-1    | 1-4     | 2-8    | 4-16    | 8-20      |
+| XP Bottle              | 0      | 0       | 1-4    | 4-12    | 8-14      |
+| Random Class Item      | 0      | ~0.2    | 1      | ~1.2    | ~2.4      |
+| Lesser Attumement Gem  | 0      | 0       | ~0.2   | ~0.4    | ~1.5      |
+| Greater Attunement Gem | 0      | 0       | 0      | ~0.2    | ~0.4      |
+| ???-?????? ????        | ~0.003 | ~0.006  | ~0.009 | ~0.012  | ~0.015    |
 
 # Problems with the last game
 CTW really loses quality with a smaller player group, especially when one of them is more experienced than the rest.
