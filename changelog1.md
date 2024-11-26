@@ -7,18 +7,18 @@ Every quadrant also receives 3 medium-champion chambers from y48 to y0 and 4 har
 
 Quadrants are weighted, meaning that some are more or less likely to spawn.
 These are the weights:
-Easy: 20
-Medium: 44
-Hard: 30
-Brutal: 5
-Champion: 1
+* Easy: 20
+* Medium: 44
+* Hard: 30
+* Brutal: 5
+* Champion: 1
 
 Each chamber has some number of variants:
-Easy: 5
-Medium: 6
-Hard: 7
-Brutal: 4
-Champion: 1
+* Easy: 5
+* Medium: 6
+* Hard: 7
+* Brutal: 4
+* Champion: 1
 
 ### Rewards
 Rewards for beating a chamber scales with difficulty. Decimal values indicate chance behavior.
