@@ -1,3 +1,40 @@
+# changelog1
+## The Parkour Chambers
+A new way of getting resources! A total of 36 Parkour Chambers will generate each game!
+
+Each neutral quadrant receives 2 chambers of any difficulty on the surface. Team quadrants will receive 2 easy-medium chambers.
+Every quadrant also receives 3 medium-champion chambers from y48 to y0 and 4 hard-champion chambers between y-1 and y-48.
+
+Quadrants are weighted, meaning that some are more or less likely to spawn.
+These are the weights:
+Easy: 20
+Medium: 44
+Hard: 30
+Brutal: 5
+Champion: 1
+
+Each chamber has some number of variants:
+Easy: 5
+Medium: 6
+Hard: 7
+Brutal: 4
+Champion: 1
+
+### Rewards
+Rewards for beating a chamber scales with difficulty.
+| Name       | Unit Value | Is Dust | Ordinal | English Translation      |
+|------------|------------|---------|---------|--------------------------|
+| UNKNOWN    | 0          | No      | 0       | Misshapen _              |
+| NANO_DUST  | 1          | Yes     | 1       | Insignificant Speck of _ |
+| MINI_DUST  | 16         | Yes     | 2       | Miniscule Pile of _      |
+| Small_DUST | 36         | Yes     | 3       | Small _ Dust             |
+| DUST       | 144        | Yes     | 4       | _ Dust                   |
+| Nugget     | 16         | No      | 5       | _ Nugget                 |
+| Ingot      | 144        | No      | 6       | _ Ingot                  |
+| Plate      | 144        | No      | 7       | _ Plate                  |
+| Rod        | 72         | No      | 8       | _ Rod                    |
+| Gear       | 576        | No      | 9       | _ Plate                  |
+
 # Problems with the last game
 CTW really loses quality with a smaller player group, especially when one of them is more experienced than the rest.
 
