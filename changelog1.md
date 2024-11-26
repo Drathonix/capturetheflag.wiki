@@ -6,12 +6,13 @@ Each neutral quadrant receives 2 chambers of any difficulty on the surface. Team
 Every quadrant also receives 3 medium-champion chambers from y48 to y0 and 4 hard-champion chambers between y-1 and y-48.
 
 Quadrants are weighted, meaning that some are more or less likely to spawn.
-These are the weights:
-* Easy: 20
-* Medium: 44
-* Hard: 30
-* Brutal: 5
-* Champion: 1
+| Difficulty | Weight | Neutral Surface | Territory Surface | Underground | Deep Underground |
+|------------|--------|-----------------|-------------------|-------------|------------------|
+| Easy       | 20     | 20%             | 31.25%            | 0%          | 0%               |
+| Medium     | 44     | 44%             | 68.75%            | 55%         | 0%               |
+| Hard       | 30     | 30%             | 0%                | 37.5%       | 83.3%            |
+| Brutal     | 5      | 5%              | 0%                | 6.25%       | 13.9%            |
+| Champion   | 1      | 1%              | 0%                | 1.125%      | 2.37%            |
 
 Each chamber has some number of variants:
 * Easy: 5
