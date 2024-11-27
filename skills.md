@@ -15,4 +15,14 @@ Detects ores and cave air when clicking a block with a pickaxe. Has a range of 5
 * Lapis Ore: 12
 * Diamond Ore: 16
 
-### 
+### Fortunate
+Tool fortune level is increased depending on depth. Above y64, the level is not increased. Below y-20 the chance to increase is 50%. The chance is doubled for breakers.
+
+## [Architect](https://github.com/Drathonix/capturetheflag/wiki/architect) Skills
+These skills are stronger when used by the [Architect](https://github.com/Drathonix/capturetheflag/wiki/architect) class.
+### Cobbler
+Generates 1 cobblestone per second. Will stop generating if you have 2 stacks in your inventory. Architects produce cobblestone 2 times faster.
+### Fortifier
+Grants a 30% chance to not consume tool durability. Applies after unbreaking.
+For Architects this ability also causes the Cobbler ability to produce Netherbricks instead. Netherbricks are immune to the Blast Pickaxe AOE.
+The chance is increased to 40% for Architects.
