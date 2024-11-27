@@ -1,4 +1,3 @@
-# changelog1
 ## The Parkour Chambers
 A new way of getting resources! A total of 36 Parkour Chambers will generate each game!
 
@@ -38,11 +37,16 @@ Rewards for beating a chamber scales with difficulty. Decimal values indicate ch
 
 # Misc Changes
 1. All furnaces now run at 3x speed (used to be a miner perk)
-2. Ranger arrow damage bonus nerfed again to 1.05.
+2. Ranger arrow damage bonus removed entirely.
+3. Blast pickaxe no longer depends on gunpowder. It has also received a minor nerf to diamond cost in exchange for gold cost.
+4. Soulbound unnerfed.
 
 # Patches
-1. Explosions no longer damage protected structures.
-2. Bricklayer logic is less dumb.
+1. Explosions no longer damage protected structures. (This was never actually used but it did exist)
+2. Bricklayer logic improved. It also no longer has the ability to bypass structure protections.
+
+# Pre-development Planning
+Below is the planning I did before starting this update, I've left it in tact for anyone interested.
 
 # Problems with the last game
 CTW really loses quality with a smaller player group, especially when one of them is more experienced than the rest.
