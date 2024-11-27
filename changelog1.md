@@ -13,6 +13,9 @@ a 2 skills of your choosing. One skill must be of your class, and all others can
 4. [Bulwark](https://github.com/Drathonix/capturetheflag/wiki/skills)
 5. [Sixth Snese](https://github.com/Drathonix/capturetheflag/wiki/skills)
 
+### Removed Skills
+1. Smelter, previously a miner passive ability that tripled furnace speed, now applied passively to everyone.
+
 ## The Parkour Chambers
 A new way of getting resources! A total of 36 Parkour Chambers will generate each game!
 
@@ -51,10 +54,9 @@ Rewards for beating a chamber scales with difficulty. Decimal values indicate ch
 | ???-?????? ????        | ~0.003 | ~0.006  | ~0.009 | ~0.012  | ~0.015    |
 
 # Misc Changes
-1. All furnaces now run at 3x speed (used to be a miner perk)
-2. Ranger arrow damage bonus removed entirely.
-3. Blast pickaxe no longer depends on gunpowder. It has also received a minor nerf to diamond cost in exchange for gold cost.
-4. Soulbound unnerfed.
+1. Ranger arrow damage bonus removed entirely.
+2. Blast pickaxe no longer depends on gunpowder. It has also received a minor nerf to diamond cost in exchange for gold cost.
+3. Soulbound unnerfed.
 
 # Patches
 1. Explosions no longer damage protected structures. (This was never actually used but it did exist)
