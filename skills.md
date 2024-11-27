@@ -32,3 +32,11 @@ The duration is 10 seconds for slayers.
 ### Bulwark
 Grants 3 seconds of resistance after a shield block. Works even when the shield is broken. Basically a brief 20% damage reduction.
 Duration is increased to 5 seconds for slayers.
+## [Ranger](https://github.com/Drathonix/capturetheflag/wiki/ranger) Skills
+These skills are stronger when used by the [Ranger](https://github.com/Drathonix/capturetheflag/wiki/ranger) class.
+### Scrounger
+20% chance to generate an arrow each second.
+50% chance for rangers.
+### Sixth Sense
+Players and mobs within a 6 block radius will glow. Sneaking players are undetected.
+Range is increased to 8 blocks for rangers.
