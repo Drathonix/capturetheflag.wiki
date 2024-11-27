@@ -15,9 +15,6 @@
 ### Buffs
 Permanent Haste I, boosted to Haste II in team territory.
 
-### Special Abilities
-Smelter: 3x furnace speed.
-
 ### Stats
 * 20% less damage from mobs
 * 20% less likely to be detected
