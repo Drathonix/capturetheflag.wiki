@@ -15,9 +15,6 @@
 ### Buffs
 Regeneration I in team territory.
 
-### Special Abilities
-Cobbler: Passively generates 1 cobblestone per second. Can be stored in chests for later. Will not work with more than one full stack in the inventory.
-
 ### Stats
 * 40% less damage from mobs
 * 30% less likely to be detected
