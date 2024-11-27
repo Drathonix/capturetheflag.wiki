@@ -1,3 +1,18 @@
+## Class And Skills Changes
+Classes will no longer be changeable via the /class command outside of the waiting phase.
+Classes will be changeable using [Greater Attunement Gems](https://github.com/Drathonix/capturetheflag/wiki/attunement-gems) which must be crafted. These are considerably expensive.
+
+## Passive abilities/skills
+First of all, "Passive Abilities" are now renamed to "Skills". [Skills](https://github.com/Drathonix/capturetheflag/wiki/skills) are special permanent boosts that are accessible to all classes. During the waiting period, players can use /skills to open the skill selection screen. Here, you must select 
+a 2 skills of your choosing. One skill must be of your class, and all others can be class in-specific. Do note that certain skills will be buffed by specific classes. Increasing the number of skills you have available is impossible? You can change skills at any point by crafting and using [Lesser Attunement Gems](https://github.com/Drathonix/capturetheflag/wiki/attunement-gems).
+
+### New Skills
+1. [Sniffer's Blessing](https://github.com/Drathonix/capturetheflag/wiki/skills)
+2. [Fortunate](https://github.com/Drathonix/capturetheflag/wiki/skills)
+3. [Fortifier](https://github.com/Drathonix/capturetheflag/wiki/skills)
+4. [Bulwark](https://github.com/Drathonix/capturetheflag/wiki/skills)
+5. [Sixth Snese](https://github.com/Drathonix/capturetheflag/wiki/skills)
+
 ## The Parkour Chambers
 A new way of getting resources! A total of 36 Parkour Chambers will generate each game!
 
