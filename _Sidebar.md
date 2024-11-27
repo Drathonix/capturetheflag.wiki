@@ -5,8 +5,8 @@
 * [Ranger](https://github.com/Drathonix/capturetheflag/wiki/ranger)
 # [Gameplay](https://github.com/Drathonix/capturetheflag/wiki/gameplay)
 * [Holy Enchanter](https://github.com/Drathonix/capturetheflag/wiki/holy_enchanter)
-* [Skills] (https://github.com/Drathonix/capturetheflag/wiki/skills)
-* [Attunement] (https://github.com/Drathonix/capturetheflag/wiki/attunement-gems)
+* [Skills](https://github.com/Drathonix/capturetheflag/wiki/skills)
+* [Attunement](https://github.com/Drathonix/capturetheflag/wiki/attunement-gems)
 
 # Changelogs
 * [0](https://github.com/Drathonix/capturetheflag/wiki/changelog0)
