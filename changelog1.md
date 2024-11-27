@@ -38,6 +38,7 @@ Rewards for beating a chamber scales with difficulty. Decimal values indicate ch
 
 # Misc Changes
 1. All furnaces now run at 3x speed (used to be a miner perk)
+2. Ranger arrow damage bonus nerfed again to 1.05.
 
 # Patches
 1. Explosions no longer damage protected structures.
