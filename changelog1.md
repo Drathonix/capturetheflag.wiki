@@ -91,7 +91,7 @@ In an effort to grant the game more balance, I'm proposing adding the ability to
 1. Classification: Ranger
 2. Nearby players and mobs are given glowing for 5 seconds. Sneaking players will not have the effect applied.
 3. Useful for finding caves or detecting players near you while they are behind walls.
-4. Range of 8 (*7) blocks.
+4. Range of 8 (*6) blocks.
 ### Fortifier
 1. Classification: Architect
 2. All items have a 40% (*30%) chance to not take any damage.
