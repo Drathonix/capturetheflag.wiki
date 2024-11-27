@@ -15,10 +15,7 @@
 * Stone Axe (vanishing), 
 * Iron Sword (vanishing)
 ### Buffs
-Health Boost I in team territory.
-
-### Special Abilities
-Bloodlust: Gain 10 seconds of speed I and 10 seconds of Strength I after killing a living being.
+Permanent Health Boost I.
 
 ### Stats
 * 10% more damage from mobs
