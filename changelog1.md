@@ -36,6 +36,13 @@ Rewards for beating a chamber scales with difficulty. Decimal values indicate ch
 | Greater Attunement Gem | 0      | 0       | 0      | ~0.2    | ~0.4      |
 | ???-?????? ????        | ~0.003 | ~0.006  | ~0.009 | ~0.012  | ~0.015    |
 
+# Misc Changes
+1. All furnaces now run at 3x speed (used to be a miner perk)
+
+# Patches
+1. Explosions no longer damage protected structures.
+2. Bricklayer logic is less dumb.
+
 # Problems with the last game
 CTW really loses quality with a smaller player group, especially when one of them is more experienced than the rest.
 
