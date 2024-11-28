@@ -17,9 +17,6 @@
 ### Buffs
 None
 
-### Special Abilities
-Scrounging: Receives 1 arrow per second, up to 64.
-
 ### Stats
 * 10% increase ranged weapon damage.
 
