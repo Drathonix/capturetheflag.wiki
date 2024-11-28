@@ -7,6 +7,7 @@
 * [Holy Enchanter](https://github.com/Drathonix/capturetheflag/wiki/holy_enchanter)
 * [Skills](https://github.com/Drathonix/capturetheflag/wiki/skills)
 * [Attunement](https://github.com/Drathonix/capturetheflag/wiki/attunement-gems)
+* [Structures](https://github.com/Drathonix/capturetheflag/wiki/structures)
 
 # Changelogs
 * [0](https://github.com/Drathonix/capturetheflag/wiki/changelog0)
