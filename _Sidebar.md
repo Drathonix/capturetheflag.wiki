@@ -8,6 +8,7 @@
 * [Skills](https://github.com/Drathonix/capturetheflag/wiki/skills)
 * [Attunement](https://github.com/Drathonix/capturetheflag/wiki/attunement-gems)
 * [Structures](https://github.com/Drathonix/capturetheflag/wiki/structures)
+* [Special Item Data](https://github.com/Drathonix/capturetheflag/wiki/item-data)
 
 # Changelogs
 * [0](https://github.com/Drathonix/capturetheflag/wiki/changelog0)
