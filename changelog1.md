@@ -30,6 +30,7 @@ These generate on the surface and supply large amounts of ore.
 2. Blast pickaxe no longer depends on gunpowder. It has also received a minor nerf to diamond cost in exchange for gold cost.
 3. Soulbound unnerfed.
 4. Added a tips system.
+5. The holy enchanter adds Soul Bound to items without it. This soul bound does not cause vanishing curse after enough deaths.
 
 # Patches
 1. Explosions no longer damage protected structures. (This was never actually used but it did exist)
