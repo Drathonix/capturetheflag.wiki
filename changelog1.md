@@ -35,7 +35,7 @@ These generate on the surface and supply large amounts of ore.
 # Patches
 1. Explosions no longer damage protected structures. (This was never actually used but it did exist)
 2. Bricklayer logic improved. It also no longer has the ability to bypass structure protections.
-
+3. Removed saddles from existence.
 
 
 
