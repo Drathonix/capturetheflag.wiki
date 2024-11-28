@@ -11,5 +11,7 @@ Level costs differ per enchantment, with the cost to enchant increasing based on
 ### Lapis
 Lapis costs increase based on the total enchantment levels present on the result item. The formula is fibonacci(n+1)x1.5 = lapisCost. Thus, it will cost 8x1.5=12 lapis to enchant Efficiency V. Adding unbreaking III will cost another (34-12)x1.5=33 lapis to enchant. Notably, this makes adding many enchantments much more difficult and expensive. Additionally, lapis is shared between team members and must be used responsibly.
 
+### Lesser Soul Bound
+Items without Soul Bound will be enchanted with 1 level of Lesser Soul Bound. Items with this buff will be kept on death.
 # Structure
 ![image](https://github.com/user-attachments/assets/b55c7452-820c-417b-85e7-7978bc72a489)
