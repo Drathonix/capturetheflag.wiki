@@ -11,7 +11,7 @@ a 2 skills of your choosing. One skill must be of your class, and all others can
 2. [Fortunate](https://github.com/Drathonix/capturetheflag/wiki/skills)
 3. [Fortifier](https://github.com/Drathonix/capturetheflag/wiki/skills)
 4. [Bulwark](https://github.com/Drathonix/capturetheflag/wiki/skills)
-5. [Sixth Snese](https://github.com/Drathonix/capturetheflag/wiki/skills)
+5. [Sixth Sense](https://github.com/Drathonix/capturetheflag/wiki/skills)
 
 ### Removed Skills
 1. Smelter, previously a miner passive ability that tripled furnace speed, now applied passively to everyone.
