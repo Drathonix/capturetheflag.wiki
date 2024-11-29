@@ -31,6 +31,7 @@ These generate on the surface and supply large amounts of ore.
 3. Soulbound unnerfed.
 4. Added a tips system.
 5. The holy enchanter adds Soul Bound to items without it. This soul bound does not cause vanishing curse after enough deaths.
+6. Fixed being unable to place blocks 1 block above the flag zone (on top of the glass)
 
 # Patches
 1. Explosions no longer damage protected structures. (This was never actually used but it did exist)
