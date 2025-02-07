@@ -11,6 +11,12 @@ It looks like this:
 ### [Holy Enchanter](https://github.com/Drathonix/capturetheflag/wiki/holy_enchanter)
 Each quadrant generates 2 holy enchanters on the world surface.
 
+### [Ore Crystals](https://github.com/Drathonix/capturetheflag/wiki/structures)
+Ore crystals generate on the surface for an easy supply of copper, iron, and diamonds.
+
+### [Parkour Chambers](https://github.com/Drathonix/capturetheflag/wiki/structures)
+Parkour chambers generate at nearly all heights and provide significant rewards for completion.
+
 ### Flags
 Flags are represented by wool are generated exactly opposite of each other. For a flag to be captured, a player must enter the glowstone zone surrounding the floating wool object and then return the stolen flag to their own. Players will glow when they are holding a flag. If the player dies the flag will be returned to its zone instantly.
 
